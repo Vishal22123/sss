@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Place Order</title>
+
+<style>
+
+body{
+    font-family:Arial;
+    background:#f4f4f4;
+}
+
+.container{
+
+    width:400px;
+
+    margin:50px auto;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:10px;
+
+    box-shadow:0 0 10px gray;
+}
+
+input,
+select{
+
+    width:100%;
+
+    padding:12px;
+
+    margin:10px 0;
+}
+
+button{
+
+    width:100%;
+
+    padding:12px;
+
+    background:orange;
+
+    color:white;
+
+    border:none;
+
+    font-size:18px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Place Order</h2>
+
+<form action="place_order.php"
+method="POST">
+
+<input type="text"
+name="name"
+placeholder="Enter Name"
+required>
+
+<input type="text"
+name="food"
+placeholder="Food Item"
+required>
+
+<input type="number"
+name="quantity"
+placeholder="Quantity"
+required>
+
+<input type="text"
+name="address"
+placeholder="Address"
+required>
+
+<select name="payment">
+
+<option>
+Cash on Delivery
+</option>
+
+<option>
+UPI
+</option>
+
+<option>
+Card
+</option>
+
+</select>
+
+<button type="submit">
+
+Order Now
+
+</button>
+
+</form>
+
+</div>
+
+</body>
+
+</html>
